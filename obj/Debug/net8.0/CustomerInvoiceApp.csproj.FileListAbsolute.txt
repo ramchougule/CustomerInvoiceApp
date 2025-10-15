@@ -1,0 +1,14 @@
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\bin\Debug\net8.0\CustomerInvoiceApp.exe
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\bin\Debug\net8.0\CustomerInvoiceApp.deps.json
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\bin\Debug\net8.0\CustomerInvoiceApp.runtimeconfig.json
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\bin\Debug\net8.0\CustomerInvoiceApp.dll
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\bin\Debug\net8.0\CustomerInvoiceApp.pdb
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.AssemblyInfoInputs.cache
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.AssemblyInfo.cs
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.csproj.CoreCompileInputs.cache
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.dll
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\refint\CustomerInvoiceApp.dll
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.pdb
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\CustomerInvoiceApp.genruntimeconfig.cache
+C:\Users\ramch\source\repos\CustomerInvoiceApp\CustomerInvoiceApp\obj\Debug\net8.0\ref\CustomerInvoiceApp.dll
